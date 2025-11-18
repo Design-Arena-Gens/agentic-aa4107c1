@@ -1,4 +1,39 @@
 # AI-Generated Project
+AI Sheet Agent - Extract and Append to Google Sheets
+====================================================
+
+Quick Start
+-----------
+
+1. Install dependencies:
+
+```
+npm install
+```
+
+2. Run locally:
+
+```
+npm run dev
+```
+
+3. Environment variables (optional but recommended):
+
+- `OPENAI_API_KEY`
+- `GOOGLE_SERVICE_ACCOUNT_EMAIL`
+- `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY` (escape newlines as \n)
+- `GOOGLE_SPREADSHEET_ID` (default spreadsheet)
+
+Without credentials, the API uses a mock OpenAI response and skips Sheets.
+
+Deploy
+------
+
+Deploy to Vercel with:
+
+```
+vercel deploy --prod --yes --token $VERCEL_TOKEN --name agentic-aa4107c1
+```
 
 This project was automatically generated using AI-powered code generation tools.
 

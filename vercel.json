@@ -1,0 +1,7 @@
+{
+  "project": "agentic-aa4107c1",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "framework": "nextjs"
+}
